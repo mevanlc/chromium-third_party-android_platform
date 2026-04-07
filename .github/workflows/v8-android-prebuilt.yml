@@ -206,7 +206,7 @@ jobs:
           echo "staging=$STAGING" >> "$GITHUB_OUTPUT"
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: v8-android-prebuilt-${{ inputs.v8_version }}
           path: |
@@ -215,7 +215,7 @@ jobs:
 
       - name: Upload build log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: v8-build-log
           path: /tmp/v8-build.log
